@@ -12,7 +12,7 @@ We will now create a new workspace and install the Target Platform to be able to
 * Create a new workspace named : **workspaceRAP**
 * In the welcome page, select *Overview*, and click on *Rich Ajax Platform (RAP)* tutorial.
  This will bring you through the different steps to install RAP Target Platform
-![Capture_d_écran__2_](https://github.com/drbecavin/bacnet-private/wiki/Capture_d_écran__2_.png)
+![image1](bacnet-private/wiki/Capture_d_écran__2_.png)
 
 * **Install the latest stable RAP Target Platform**
 * You need to install Eclipse e4 RAP target platform. Go in *Window > Preferences > Plug-in Development > Target Platform*. You should see your installed RAP target platform.
