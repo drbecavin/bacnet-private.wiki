@@ -12,7 +12,7 @@ We will now create a new workspace and install the Target Platform to be able to
 * Create a new workspace named : **workspaceRAP**
 * In the welcome page, select *Overview*, and click on *Rich Ajax Platform (RAP)* tutorial.
  This will bring you through the different steps to install RAP Target Platform
-
+![Image1](wiki/Capture_d_écran__2_.png)
 ![Capture_d_écran__2_](wiki/Capture_d_écran__2_.png)
 
 * **Install the latest stable RAP Target Platform**
